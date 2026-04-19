@@ -1,0 +1,18 @@
+# OS
+.DS_Store
+
+# Old working directories and superseded outputs
+240224/
+cbdc-haircut-v1.nb
+cbdc-haircut-v2.nb
+lambda_graph.pdf
+lambda_graph_percent.pdf
+mu_graph.pdf
+mu_graph_percent.pdf
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
